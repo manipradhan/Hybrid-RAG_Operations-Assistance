@@ -1,0 +1,5 @@
+The application should support requests such as:
+Q1: "My ACH transfer has been pending for three days. The customer says this is urgent. Can we retry it?"
+Q2: "I was charged a monthly account maintenance fee even though my account should qualify for a waiver."
+Q3: "A user reports a login from an unfamiliar device and cannot reset the password."
+Q4: "The mobile app closes whenever the user opens the transfer screen."
