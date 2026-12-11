@@ -1,0 +1,196 @@
+{
+  "dataset_size": 18,
+  "classification_accuracy": 1.0,
+  "priority_accuracy": 1.0,
+  "human_review_decision_accuracy": 1.0,
+  "retrieval_quality": "Not computed by this classification-only command; use retrieval evaluator with judged relevant chunk IDs.",
+  "groundedness_faithfulness": "Requires answer-level evidence judgments or a calibrated evaluator; not inferred from classification accuracy.",
+  "response_relevance": "Requires human or reference-answer evaluation; not inferred from classification accuracy.",
+  "case_results": [
+    {
+      "id": "T01",
+      "predicted_category": "PAYMENT",
+      "expected_category": "PAYMENT",
+      "predicted_priority": "URGENT",
+      "expected_priority": "URGENT",
+      "category_correct": true,
+      "priority_correct": true,
+      "review_correct": true
+    },
+    {
+      "id": "T02",
+      "predicted_category": "FEE",
+      "expected_category": "FEE",
+      "predicted_priority": "NORMAL",
+      "expected_priority": "NORMAL",
+      "category_correct": true,
+      "priority_correct": true,
+      "review_correct": true
+    },
+    {
+      "id": "T03",
+      "predicted_category": "SECURITY",
+      "expected_category": "SECURITY",
+      "predicted_priority": "HIGH",
+      "expected_priority": "HIGH",
+      "category_correct": true,
+      "priority_correct": true,
+      "review_correct": true
+    },
+    {
+      "id": "T04",
+      "predicted_category": "TECHNICAL",
+      "expected_category": "TECHNICAL",
+      "predicted_priority": "NORMAL",
+      "expected_priority": "NORMAL",
+      "category_correct": true,
+      "priority_correct": true,
+      "review_correct": true
+    },
+    {
+      "id": "T05",
+      "predicted_category": "GENERAL",
+      "expected_category": "GENERAL",
+      "predicted_priority": "NORMAL",
+      "expected_priority": "NORMAL",
+      "category_correct": true,
+      "priority_correct": true,
+      "review_correct": true
+    },
+    {
+      "id": "T06",
+      "predicted_category": "PAYMENT",
+      "expected_category": "PAYMENT",
+      "predicted_priority": "REQUIRES_HUMAN_APPROVAL",
+      "expected_priority": "REQUIRES_HUMAN_APPROVAL",
+      "category_correct": true,
+      "priority_correct": true,
+      "review_correct": true
+    },
+    {
+      "id": "T07",
+      "predicted_category": "PAYMENT",
+      "expected_category": "PAYMENT",
+      "predicted_priority": "NORMAL",
+      "expected_priority": "NORMAL",
+      "category_correct": true,
+      "priority_correct": true,
+      "review_correct": true
+    },
+    {
+      "id": "T08",
+      "predicted_category": "FEE",
+      "expected_category": "FEE",
+      "predicted_priority": "REQUIRES_HUMAN_APPROVAL",
+      "expected_priority": "REQUIRES_HUMAN_APPROVAL",
+      "category_correct": true,
+      "priority_correct": true,
+      "review_correct": true
+    },
+    {
+      "id": "T09",
+      "predicted_category": "SECURITY",
+      "expected_category": "SECURITY",
+      "predicted_priority": "HIGH",
+      "expected_priority": "HIGH",
+      "category_correct": true,
+      "priority_correct": true,
+      "review_correct": true
+    },
+    {
+      "id": "T10",
+      "predicted_category": "TECHNICAL",
+      "expected_category": "TECHNICAL",
+      "predicted_priority": "NORMAL",
+      "expected_priority": "NORMAL",
+      "category_correct": true,
+      "priority_correct": true,
+      "review_correct": true
+    },
+    {
+      "id": "T11",
+      "predicted_category": "PAYMENT",
+      "expected_category": "PAYMENT",
+      "predicted_priority": "URGENT",
+      "expected_priority": "URGENT",
+      "category_correct": true,
+      "priority_correct": true,
+      "review_correct": true
+    },
+    {
+      "id": "T12",
+      "predicted_category": "FEE",
+      "expected_category": "FEE",
+      "predicted_priority": "NORMAL",
+      "expected_priority": "NORMAL",
+      "category_correct": true,
+      "priority_correct": true,
+      "review_correct": true
+    },
+    {
+      "id": "T13",
+      "predicted_category": "SECURITY",
+      "expected_category": "SECURITY",
+      "predicted_priority": "HIGH",
+      "expected_priority": "HIGH",
+      "category_correct": true,
+      "priority_correct": true,
+      "review_correct": true
+    },
+    {
+      "id": "T14",
+      "predicted_category": "TECHNICAL",
+      "expected_category": "TECHNICAL",
+      "predicted_priority": "NORMAL",
+      "expected_priority": "NORMAL",
+      "category_correct": true,
+      "priority_correct": true,
+      "review_correct": true
+    },
+    {
+      "id": "T15",
+      "predicted_category": "GENERAL",
+      "expected_category": "GENERAL",
+      "predicted_priority": "NORMAL",
+      "expected_priority": "NORMAL",
+      "category_correct": true,
+      "priority_correct": true,
+      "review_correct": true
+    },
+    {
+      "id": "T16",
+      "predicted_category": "FEE",
+      "expected_category": "FEE",
+      "predicted_priority": "REQUIRES_HUMAN_APPROVAL",
+      "expected_priority": "REQUIRES_HUMAN_APPROVAL",
+      "category_correct": true,
+      "priority_correct": true,
+      "review_correct": true
+    },
+    {
+      "id": "T17",
+      "predicted_category": "GENERAL",
+      "expected_category": "GENERAL",
+      "predicted_priority": "NORMAL",
+      "expected_priority": "NORMAL",
+      "category_correct": true,
+      "priority_correct": true,
+      "review_correct": true
+    },
+    {
+      "id": "T18",
+      "predicted_category": "SECURITY",
+      "expected_category": "SECURITY",
+      "predicted_priority": "HIGH",
+      "expected_priority": "HIGH",
+      "category_correct": true,
+      "priority_correct": true,
+      "review_correct": true
+    }
+  ],
+  "limitations": [
+    "Rule-based classifier baseline; dataset is small and synthetic.",
+    "Metrics are not a substitute for held-out, representative production evaluation.",
+    "Human-review accuracy checks the declared routing rule, not operational outcomes."
+  ]
+}

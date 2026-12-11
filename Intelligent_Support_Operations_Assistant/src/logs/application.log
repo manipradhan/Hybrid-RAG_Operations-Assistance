@@ -1,0 +1,1209 @@
+2026-11-18 19:26:55,528 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-18 19:26:55,830 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-18 19:26:55,854 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-11-18 19:26:56,548 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-18 19:26:56,789 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-18 19:26:57,083 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-11-18 19:26:57,085 | WARNING | huggingface_hub.utils._http | trace_id=- span_id=- | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-18 19:26:57,165 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-18 19:26:57,397 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L-6-v2 "HTTP/1.1 307 Temporary Redirect"
+2026-11-18 19:26:57,635 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-18 19:26:57,880 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L-6-v2/resolve/233902d25c440f23af6f7d6e94d2946bac0bee0a/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-18 19:26:58,115 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/233902d25c440f23af6f7d6e94d2946bac0bee0a/modules.json "HTTP/1.1 404 Not Found"
+2026-11-18 19:26:58,119 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No modules.json found for cross-encoder/ms-marco-MiniLM-L-6-v2, initializing a new CrossEncoder model.
+2026-11-18 19:26:58,573 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L-6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-11-18 19:26:58,832 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-18 19:26:59,083 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L-6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-11-18 19:26:59,328 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-18 19:28:38,435 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-18 19:28:38,719 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-18 19:28:38,728 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-11-18 19:28:39,429 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-18 19:28:39,712 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-18 19:28:40,145 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-11-18 19:28:40,146 | WARNING | huggingface_hub.utils._http | trace_id=- span_id=- | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-18 19:28:41,754 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-18 19:28:41,992 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-18 19:28:41,997 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-11-18 19:28:42,524 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-18 19:28:42,779 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-18 19:28:43,162 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-11-18 19:28:43,454 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-18 19:28:43,695 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-18 19:28:43,707 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-11-18 19:28:44,100 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-18 19:28:44,361 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-18 19:28:44,650 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-11-18 19:28:44,930 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-18 19:28:45,178 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-18 19:28:45,184 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-11-18 19:28:45,574 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-18 19:28:45,819 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-18 19:28:46,116 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-11-18 19:28:46,639 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-18 19:28:46,899 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-18 19:28:46,911 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-11-18 19:28:47,359 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-18 19:28:47,615 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-18 19:28:47,947 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-11-18 19:28:49,045 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-18 19:28:49,300 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-18 19:28:49,315 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-11-18 19:28:49,722 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-18 19:28:49,974 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-18 19:28:50,283 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-11-18 19:28:50,510 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-18 19:28:50,748 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-18 19:28:50,760 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-11-18 19:28:51,180 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-18 19:28:51,439 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-18 19:28:51,723 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-11-18 19:28:52,215 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-18 19:28:52,496 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-18 19:28:52,507 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-11-18 19:28:52,922 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-18 19:28:53,177 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-18 19:28:53,491 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-11-18 19:28:54,542 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-18 19:28:54,778 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-18 19:28:54,788 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-11-18 19:28:55,220 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-18 19:28:55,474 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-18 19:28:55,771 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-11-18 19:28:56,643 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-18 19:28:56,877 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-18 19:28:56,889 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-11-18 19:28:57,341 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-18 19:28:57,578 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-18 19:28:57,902 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-11-18 19:35:07,104 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-18 19:35:07,480 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-18 19:35:07,509 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-11-18 19:35:08,136 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-18 19:35:08,392 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-18 19:35:08,685 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-11-18 19:35:08,822 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-18 19:35:09,054 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L-6-v2 "HTTP/1.1 307 Temporary Redirect"
+2026-11-18 19:35:09,309 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-18 19:35:09,576 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L-6-v2/resolve/233902d25c440f23af6f7d6e94d2946bac0bee0a/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-18 19:35:09,823 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/233902d25c440f23af6f7d6e94d2946bac0bee0a/modules.json "HTTP/1.1 404 Not Found"
+2026-11-18 19:35:09,824 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No modules.json found for cross-encoder/ms-marco-MiniLM-L-6-v2, initializing a new CrossEncoder model.
+2026-11-18 19:35:10,272 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L-6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-11-18 19:35:10,530 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-18 19:35:10,765 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L-6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-11-18 19:35:11,006 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-18 19:35:12,040 | INFO | support_assistant.api | trace_id=e6f39621f0242db6ff1d54cf0f7f61fc span_id=ae4873c0a491a3be | http_request request_id=997dcbe4-cda5-46cf-b446-6ec2f53f8e2e method=GET path=/docs status=200 duration_ms=1.09
+2026-11-18 19:35:12,372 | INFO | support_assistant.api | trace_id=8307423e90416274f93f94562e1fc370 span_id=2ea79f6e745055bf | http_request request_id=62e95dcd-79cc-4cb0-9a27-96b84014bea6 method=GET path=/openapi.json status=200 duration_ms=9.19
+2026-11-18 19:37:13,208 | INFO | httpx2 | trace_id=83a55e9aaf2bae8477f5d7d00ec38f96 span_id=bd5fb4da2277ef38 | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-18 19:37:54,131 | INFO | support_assistant.generation.llm_service | trace_id=83a55e9aaf2bae8477f5d7d00ec38f96 span_id=bd5fb4da2277ef38 | llm_call_completed provider=openrouter model=openrouter/free duration_ms=44230.83
+2026-11-18 19:37:54,145 | INFO | support_assistant.api | trace_id=83a55e9aaf2bae8477f5d7d00ec38f96 span_id=2bc204f0f1648827 | http_request request_id=2affc094-8d92-4d47-93a0-763fa566e07f method=POST path=/api/v1/query status=200 duration_ms=46267.7
+2026-11-18 19:42:13,387 | INFO | httpx2 | trace_id=e91154fa030a3b1b23e93dc650476d01 span_id=5c180d89deec6efb | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-18 19:42:27,652 | ERROR | support_assistant.generation.llm_service | trace_id=e91154fa030a3b1b23e93dc650476d01 span_id=5c180d89deec6efb | llm_call_failed provider=openrouter model=openrouter/free
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 79, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+2026-11-18 19:42:27,719 | ERROR | support_assistant.api | trace_id=e91154fa030a3b1b23e93dc650476d01 span_id=369dc3c59895a888 | query_failed
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\api.py", line 57, in query
+    return workflow.run(request.question, generate_answer=request.generate_answer)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 183, in run
+    state = self.graph.invoke(initial, config=config)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4025, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3084, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 117, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 79, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+During task with name 'generate' and id '41cc58cd-eb0d-de65-d66f-6bf2156e71e8'
+2026-11-18 19:42:27,724 | INFO | support_assistant.api | trace_id=e91154fa030a3b1b23e93dc650476d01 span_id=c8f6e5a74a99eb87 | http_request request_id=194a5f46-d0ee-4e8b-8aac-ec1a2a2c08d6 method=POST path=/api/v1/query status=500 duration_ms=19854.29
+2026-11-18 19:43:02,378 | INFO | httpx2 | trace_id=c829db6164362ac0f7d0b4d540d9a9d4 span_id=48e1b52a1f9f6615 | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-18 19:43:16,165 | INFO | support_assistant.generation.llm_service | trace_id=c829db6164362ac0f7d0b4d540d9a9d4 span_id=48e1b52a1f9f6615 | llm_call_completed provider=openrouter model=openrouter/free duration_ms=16926.89
+2026-11-18 19:46:30,560 | INFO | support_assistant.api | trace_id=c829db6164362ac0f7d0b4d540d9a9d4 span_id=a84d2ccd8979f2da | http_request request_id=5f9f1d0c-53cb-49a5-a185-951bad4ba96e method=POST path=/api/v1/query status=200 duration_ms=213340.41
+2026-11-18 19:52:06,195 | INFO | support_assistant.api | trace_id=a7cb08eb32f61e9150ec3150285ff683 span_id=201182ec8f4df943 | http_request request_id=cec658fe-d98f-4e42-9ee6-656cfe87ee0c method=POST path=/api/v1/query status=200 duration_ms=2021.84
+2026-11-18 19:58:06,060 | INFO | httpx2 | trace_id=c9c5ea07757baca7d90acd2ff254f8f1 span_id=e3e86b99ece14417 | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-18 19:58:08,147 | INFO | support_assistant.generation.llm_service | trace_id=c9c5ea07757baca7d90acd2ff254f8f1 span_id=e3e86b99ece14417 | llm_call_completed provider=openrouter model=openrouter/free duration_ms=5349.50
+2026-11-18 19:58:08,155 | INFO | support_assistant.api | trace_id=c9c5ea07757baca7d90acd2ff254f8f1 span_id=308b9a7df4b51f75 | http_request request_id=6983ebf0-eca7-4ad5-af9e-ad570fb5b884 method=POST path=/api/v1/query status=200 duration_ms=7179.51
+2026-11-18 20:55:12,580 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-18 20:55:12,872 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-11-18 20:55:13,107 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-18 20:55:13,118 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-11-18 20:55:13,702 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-18 20:55:13,968 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-18 20:55:14,670 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-11-18 20:55:14,673 | WARNING | huggingface_hub.utils._http | trace_id=- span_id=- | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-18 20:55:14,899 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-18 20:55:15,218 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L-6-v2 "HTTP/1.1 307 Temporary Redirect"
+2026-11-18 20:55:15,524 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-18 20:55:15,897 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L-6-v2/resolve/233902d25c440f23af6f7d6e94d2946bac0bee0a/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-18 20:55:16,203 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/233902d25c440f23af6f7d6e94d2946bac0bee0a/modules.json "HTTP/1.1 404 Not Found"
+2026-11-18 20:55:16,205 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No modules.json found for cross-encoder/ms-marco-MiniLM-L-6-v2, initializing a new CrossEncoder model.
+2026-11-18 20:55:16,637 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L-6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-11-18 20:55:16,934 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-18 20:55:17,203 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L-6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 307 Temporary Redirect"
+2026-11-18 20:55:17,447 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-18 20:55:17,546 | INFO | support_assistant.retrieval.reranker | trace_id=d9a68ca9cb3e1b7e9c1b0ebb2e38b444 span_id=2242919969bf5ccf | #--->>Starting document reranking
+2026-11-18 20:55:22,688 | INFO | httpx2 | trace_id=d9a68ca9cb3e1b7e9c1b0ebb2e38b444 span_id=b354b22a7cb7784d | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-18 20:55:26,295 | INFO | support_assistant.generation.llm_service | trace_id=d9a68ca9cb3e1b7e9c1b0ebb2e38b444 span_id=b354b22a7cb7784d | llm_call_completed provider=openrouter model=openrouter/free duration_ms=6767.63
+2026-11-18 21:09:59,055 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-18 21:15:08,762 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-18 21:15:08,780 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-11-18 21:15:09,397 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-18 21:15:09,666 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-18 21:15:09,975 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-11-18 21:15:09,977 | WARNING | huggingface_hub.utils._http | trace_id=- span_id=- | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-18 21:15:10,119 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-18 21:15:10,354 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-18 21:15:10,594 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/233902d25c440f23af6f7d6e94d2946bac0bee0a/modules.json "HTTP/1.1 404 Not Found"
+2026-11-18 21:15:10,599 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-11-18 21:15:10,836 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/233902d25c440f23af6f7d6e94d2946bac0bee0a/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-18 21:15:10,853 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/cross-encoder/ms-marco-MiniLM-L6-v2/233902d25c440f23af6f7d6e94d2946bac0bee0a/config.json?%2Fcross-encoder%2Fms-marco-MiniLM-L6-v2%2Fresolve%2F233902d25c440f23af6f7d6e94d2946bac0bee0a%2Fconfig.json=&etag=%2288bc4f74b33a2073abc9a66cb532b889448ac3ed%22 "HTTP/1.1 200 OK"
+2026-11-18 21:15:10,876 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/cross-encoder/ms-marco-MiniLM-L6-v2/233902d25c440f23af6f7d6e94d2946bac0bee0a/config.json?%2Fcross-encoder%2Fms-marco-MiniLM-L6-v2%2Fresolve%2F233902d25c440f23af6f7d6e94d2946bac0bee0a%2Fconfig.json=&etag=%2288bc4f74b33a2073abc9a66cb532b889448ac3ed%22 "HTTP/1.1 200 OK"
+2026-11-18 21:15:11,130 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/233902d25c440f23af6f7d6e94d2946bac0bee0a/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-11-18 21:15:11,387 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/233902d25c440f23af6f7d6e94d2946bac0bee0a/model.safetensors "HTTP/1.1 302 Found"
+2026-11-18 21:15:11,805 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/233902d25c440f23af6f7d6e94d2946bac0bee0a/processor_config.json "HTTP/1.1 404 Not Found"
+2026-11-18 21:15:12,066 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/233902d25c440f23af6f7d6e94d2946bac0bee0a/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-11-18 21:15:12,329 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/233902d25c440f23af6f7d6e94d2946bac0bee0a/video_preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-11-18 21:15:12,573 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/233902d25c440f23af6f7d6e94d2946bac0bee0a/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-18 21:15:12,591 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/cross-encoder/ms-marco-MiniLM-L6-v2/233902d25c440f23af6f7d6e94d2946bac0bee0a/tokenizer_config.json?%2Fcross-encoder%2Fms-marco-MiniLM-L6-v2%2Fresolve%2F233902d25c440f23af6f7d6e94d2946bac0bee0a%2Ftokenizer_config.json=&etag=%22a2435fedfac32b9ad70f052d4f84007730cd3109%22 "HTTP/1.1 200 OK"
+2026-11-18 21:15:12,616 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/cross-encoder/ms-marco-MiniLM-L6-v2/233902d25c440f23af6f7d6e94d2946bac0bee0a/tokenizer_config.json?%2Fcross-encoder%2Fms-marco-MiniLM-L6-v2%2Fresolve%2F233902d25c440f23af6f7d6e94d2946bac0bee0a%2Ftokenizer_config.json=&etag=%22a2435fedfac32b9ad70f052d4f84007730cd3109%22 "HTTP/1.1 200 OK"
+2026-11-18 21:15:12,886 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-18 21:15:13,138 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-18 21:17:05,518 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/233902d25c440f23af6f7d6e94d2946bac0bee0a/vocab.txt "HTTP/1.1 307 Temporary Redirect"
+2026-11-18 21:17:05,529 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/cross-encoder/ms-marco-MiniLM-L6-v2/233902d25c440f23af6f7d6e94d2946bac0bee0a/vocab.txt?%2Fcross-encoder%2Fms-marco-MiniLM-L6-v2%2Fresolve%2F233902d25c440f23af6f7d6e94d2946bac0bee0a%2Fvocab.txt=&etag=%22fb140275c155a9c7c5a3b3e0e77a9e839594a938%22 "HTTP/1.1 200 OK"
+2026-11-18 21:17:05,543 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/cross-encoder/ms-marco-MiniLM-L6-v2/233902d25c440f23af6f7d6e94d2946bac0bee0a/vocab.txt?%2Fcross-encoder%2Fms-marco-MiniLM-L6-v2%2Fresolve%2F233902d25c440f23af6f7d6e94d2946bac0bee0a%2Fvocab.txt=&etag=%22fb140275c155a9c7c5a3b3e0e77a9e839594a938%22 "HTTP/1.1 200 OK"
+2026-11-18 21:17:05,811 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/233902d25c440f23af6f7d6e94d2946bac0bee0a/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-18 21:17:05,824 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/cross-encoder/ms-marco-MiniLM-L6-v2/233902d25c440f23af6f7d6e94d2946bac0bee0a/tokenizer.json?%2Fcross-encoder%2Fms-marco-MiniLM-L6-v2%2Fresolve%2F233902d25c440f23af6f7d6e94d2946bac0bee0a%2Ftokenizer.json=&etag=%22688882a79f44442ddc1f60d70334a7ff5df0fb47%22 "HTTP/1.1 200 OK"
+2026-11-18 21:17:05,840 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/cross-encoder/ms-marco-MiniLM-L6-v2/233902d25c440f23af6f7d6e94d2946bac0bee0a/tokenizer.json?%2Fcross-encoder%2Fms-marco-MiniLM-L6-v2%2Fresolve%2F233902d25c440f23af6f7d6e94d2946bac0bee0a%2Ftokenizer.json=&etag=%22688882a79f44442ddc1f60d70334a7ff5df0fb47%22 "HTTP/1.1 200 OK"
+2026-11-18 21:17:06,115 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/233902d25c440f23af6f7d6e94d2946bac0bee0a/added_tokens.json "HTTP/1.1 404 Not Found"
+2026-11-18 21:17:06,382 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/233902d25c440f23af6f7d6e94d2946bac0bee0a/special_tokens_map.json "HTTP/1.1 307 Temporary Redirect"
+2026-11-18 21:17:06,399 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/cross-encoder/ms-marco-MiniLM-L6-v2/233902d25c440f23af6f7d6e94d2946bac0bee0a/special_tokens_map.json?%2Fcross-encoder%2Fms-marco-MiniLM-L6-v2%2Fresolve%2F233902d25c440f23af6f7d6e94d2946bac0bee0a%2Fspecial_tokens_map.json=&etag=%227520992f25914d962f0e2fd0e0566fc33d19ec59%22 "HTTP/1.1 200 OK"
+2026-11-18 21:17:06,411 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/resolve-cache/models/cross-encoder/ms-marco-MiniLM-L6-v2/233902d25c440f23af6f7d6e94d2946bac0bee0a/special_tokens_map.json?%2Fcross-encoder%2Fms-marco-MiniLM-L6-v2%2Fresolve%2F233902d25c440f23af6f7d6e94d2946bac0bee0a%2Fspecial_tokens_map.json=&etag=%227520992f25914d962f0e2fd0e0566fc33d19ec59%22 "HTTP/1.1 200 OK"
+2026-11-18 21:17:06,649 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/233902d25c440f23af6f7d6e94d2946bac0bee0a/chat_template.jinja "HTTP/1.1 404 Not Found"
+2026-11-18 21:17:06,742 | INFO | support_assistant.retrieval.reranker | trace_id=f3b9ca7e6d4e16a53fee0f00a6744e72 span_id=e4cf1d6faf219918 | #--->>Starting document reranking
+2026-11-18 21:17:11,758 | INFO | httpx2 | trace_id=f3b9ca7e6d4e16a53fee0f00a6744e72 span_id=c58c945df098d68b | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-18 21:17:38,627 | INFO | support_assistant.generation.llm_service | trace_id=f3b9ca7e6d4e16a53fee0f00a6744e72 span_id=c58c945df098d68b | llm_call_completed provider=openrouter model=openrouter/free duration_ms=30080.30
+2026-11-18 21:27:40,540 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-18 21:27:40,858 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-18 21:27:40,875 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-11-18 21:27:41,452 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-18 21:27:41,706 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-18 21:27:42,023 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-11-18 21:27:42,025 | WARNING | huggingface_hub.utils._http | trace_id=- span_id=- | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-18 21:27:42,178 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-18 21:27:42,431 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-18 21:27:42,705 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/233902d25c440f23af6f7d6e94d2946bac0bee0a/modules.json "HTTP/1.1 404 Not Found"
+2026-11-18 21:27:42,706 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-11-18 21:27:43,106 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-18 21:27:43,356 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-18 21:27:44,263 | INFO | support_assistant.api | trace_id=f40f4c6b2b8513d1b35510dbd9e06f06 span_id=783b15b43a767976 | http_request request_id=6b049183-1134-48e3-adb2-9d40434345e7 method=GET path=/docs status=200 duration_ms=0.9
+2026-11-18 21:27:44,432 | INFO | support_assistant.api | trace_id=8fbf5817394093fb59ddb44f0de35450 span_id=8d831d092eb6f922 | http_request request_id=655fe421-0add-4792-846b-a5933970e933 method=GET path=/openapi.json status=200 duration_ms=10.59
+2026-11-18 21:28:58,349 | INFO | support_assistant.retrieval.reranker | trace_id=260061c16acf1e886c23c0b65757d378 span_id=df70eee3d9810391 | #--->>Starting document reranking
+2026-11-18 21:29:00,374 | INFO | support_assistant.api | trace_id=260061c16acf1e886c23c0b65757d378 span_id=7b07e794728f698a | http_request request_id=26c18b14-3059-4f82-9217-8a282f7836f7 method=POST path=/api/v1/query status=200 duration_ms=2083.99
+2026-11-18 21:59:01,656 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-18 21:59:50,833 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-18 21:59:50,853 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-11-18 21:59:51,406 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-18 21:59:51,692 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-18 21:59:51,997 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-11-18 21:59:51,999 | WARNING | huggingface_hub.utils._http | trace_id=- span_id=- | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-18 21:59:52,137 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-18 21:59:52,410 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-18 21:59:52,661 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/233902d25c440f23af6f7d6e94d2946bac0bee0a/modules.json "HTTP/1.1 404 Not Found"
+2026-11-18 21:59:52,664 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-11-18 21:59:53,055 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-18 21:59:53,292 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-18 22:00:06,319 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-18 22:00:06,793 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-18 22:00:06,802 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-11-18 22:00:07,356 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-18 22:00:07,619 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-18 22:00:07,961 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-11-18 22:00:07,963 | WARNING | huggingface_hub.utils._http | trace_id=- span_id=- | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-18 22:00:08,100 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-18 22:00:08,355 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-18 22:00:08,602 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/233902d25c440f23af6f7d6e94d2946bac0bee0a/modules.json "HTTP/1.1 404 Not Found"
+2026-11-18 22:00:08,604 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-11-18 22:00:09,035 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-18 22:00:09,287 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-18 22:12:45,579 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-18 22:12:45,923 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-18 22:12:45,939 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-11-18 22:12:46,477 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-18 22:12:46,741 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-18 22:12:47,049 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-11-18 22:12:47,050 | WARNING | huggingface_hub.utils._http | trace_id=- span_id=- | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-18 22:12:47,176 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-18 22:12:47,418 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-18 22:12:47,664 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/233902d25c440f23af6f7d6e94d2946bac0bee0a/modules.json "HTTP/1.1 404 Not Found"
+2026-11-18 22:12:47,667 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-11-18 22:12:48,074 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-18 22:12:48,349 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-18 22:12:48,453 | INFO | support_assistant.retrieval.reranker | trace_id=d5a42aecca602d75e77b41b65c7e9c1e span_id=16e45d7f85785d8f | #--->>Starting document reranking
+2026-11-18 22:12:53,610 | INFO | httpx2 | trace_id=d5a42aecca602d75e77b41b65c7e9c1e span_id=70bb8b93b0e355ec | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-18 22:13:07,325 | ERROR | support_assistant.generation.llm_service | trace_id=d5a42aecca602d75e77b41b65c7e9c1e span_id=70bb8b93b0e355ec | llm_call_failed provider=openrouter model=openrouter/free
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+2026-11-18 22:16:53,450 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-18 22:16:54,023 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-18 22:16:54,049 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-11-18 22:16:54,618 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-18 22:16:54,992 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-18 22:16:55,389 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-11-18 22:16:55,497 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-18 22:16:55,866 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-18 22:16:56,221 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/233902d25c440f23af6f7d6e94d2946bac0bee0a/modules.json "HTTP/1.1 404 Not Found"
+2026-11-18 22:16:56,224 | WARNING | huggingface_hub.utils._http | trace_id=- span_id=- | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-18 22:16:56,226 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-11-18 22:16:56,665 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-18 22:16:56,955 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-18 22:16:59,821 | INFO | support_assistant.api | trace_id=0fdee4c6c56cac3090d3d786ca31108d span_id=2da78623dc693f30 | http_request request_id=b126a3fb-dc99-44cf-9629-c98a3ab69082 method=GET path=/docs status=200 duration_ms=0.87
+2026-11-18 22:16:59,952 | INFO | support_assistant.api | trace_id=cd9558219840462ecbfe14666e2c7690 span_id=4f65b7d879d3ce7d | http_request request_id=5439d11a-aeb8-41a4-ab00-e8eb46edc76f method=GET path=/openapi.json status=200 duration_ms=11.87
+2026-11-18 22:17:30,203 | INFO | support_assistant.retrieval.reranker | trace_id=db75481b0d03fa6065d95d8c732ec80e span_id=43becca2e7370237 | #--->>Starting document reranking
+2026-11-18 22:17:32,344 | INFO | support_assistant.api | trace_id=db75481b0d03fa6065d95d8c732ec80e span_id=70b72f2a12146dbe | http_request request_id=200366de-9305-405d-abfe-5a7fe8528dd6 method=POST path=/api/v1/query status=200 duration_ms=2200.86
+2026-11-18 23:17:54,347 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-18 23:17:54,639 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-18 23:17:54,652 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-11-18 23:17:55,201 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-18 23:17:55,446 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-18 23:17:55,739 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-11-18 23:17:55,741 | WARNING | huggingface_hub.utils._http | trace_id=- span_id=- | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-18 23:17:55,865 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-18 23:17:56,106 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-18 23:17:56,349 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/233902d25c440f23af6f7d6e94d2946bac0bee0a/modules.json "HTTP/1.1 404 Not Found"
+2026-11-18 23:17:56,350 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-11-18 23:17:56,803 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-18 23:17:57,052 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-18 23:17:57,146 | INFO | support_assistant.retrieval.reranker | trace_id=21df88b2989ab317b5198e28e8944922 span_id=f9ce4e5b2809a8e7 | #--->>Starting document reranking
+2026-11-18 23:18:02,141 | INFO | httpx2 | trace_id=21df88b2989ab317b5198e28e8944922 span_id=c9b9fde369b876da | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-18 23:18:26,243 | INFO | support_assistant.generation.llm_service | trace_id=21df88b2989ab317b5198e28e8944922 span_id=c9b9fde369b876da | llm_call_completed provider=openrouter model=openrouter/free duration_ms=27288.81
+2026-11-18 23:20:45,133 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-18 23:20:45,419 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-18 23:20:45,436 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-11-18 23:20:46,018 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-18 23:20:46,262 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-18 23:20:46,591 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-11-18 23:20:46,592 | WARNING | huggingface_hub.utils._http | trace_id=- span_id=- | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-18 23:20:46,722 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-18 23:20:46,958 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-18 23:20:47,201 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/233902d25c440f23af6f7d6e94d2946bac0bee0a/modules.json "HTTP/1.1 404 Not Found"
+2026-11-18 23:20:47,202 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-11-18 23:20:47,588 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-18 23:20:47,851 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-18 23:20:54,219 | INFO | support_assistant.api | trace_id=297ffafdcebf8ce36ae0c714fb2d411b span_id=87009e0fa05681ed | http_request request_id=8b7286a5-b19b-4895-998f-c8a7f8249f15 method=GET path=/docs status=200 duration_ms=1.11
+2026-11-18 23:20:54,384 | INFO | support_assistant.api | trace_id=2f1359392f03a7f9ab2c70dce4d3f01c span_id=84d835f8cbfab7cc | http_request request_id=19d0ff45-fbc8-4ce5-b5b2-911b54ad2cca method=GET path=/openapi.json status=200 duration_ms=10.68
+2026-11-18 23:21:25,354 | INFO | support_assistant.retrieval.reranker | trace_id=69d75fefbc9d1888bef2fb7d0a2d1511 span_id=8f6f9b444623eaa4 | #--->>Starting document reranking
+2026-11-18 23:21:30,670 | INFO | httpx2 | trace_id=69d75fefbc9d1888bef2fb7d0a2d1511 span_id=dad2e36795fc3328 | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-18 23:21:33,887 | ERROR | support_assistant.generation.llm_service | trace_id=69d75fefbc9d1888bef2fb7d0a2d1511 span_id=dad2e36795fc3328 | llm_call_failed provider=openrouter model=openrouter/free
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+2026-11-18 23:21:33,917 | ERROR | support_assistant.api | trace_id=69d75fefbc9d1888bef2fb7d0a2d1511 span_id=998675d8d0ba56c5 | query_failed
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\api.py", line 57, in query
+    return workflow.run(request.question, generate_answer=request.generate_answer)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 325, in run
+    state = self.graph.invoke(initial, config=config)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4025, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3084, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+During task with name 'generate' and id '6e93096b-f9b1-ffab-d962-0d3555f19f51'
+2026-11-18 23:21:33,922 | INFO | support_assistant.api | trace_id=69d75fefbc9d1888bef2fb7d0a2d1511 span_id=88f268663457b8a1 | http_request request_id=a436d653-e35c-4450-be8c-7a08fa17dd9d method=POST path=/api/v1/query status=500 duration_ms=8628.76
+2026-11-18 23:24:56,466 | INFO | support_assistant.retrieval.reranker | trace_id=02ea51578a202690da3df3f1e8d0c125 span_id=ace7a6fe9e49457c | #--->>Starting document reranking
+2026-11-18 23:25:02,095 | INFO | httpx2 | trace_id=02ea51578a202690da3df3f1e8d0c125 span_id=3dc4b350c38b7bf2 | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-18 23:25:16,087 | ERROR | support_assistant.generation.llm_service | trace_id=02ea51578a202690da3df3f1e8d0c125 span_id=3dc4b350c38b7bf2 | llm_call_failed provider=openrouter model=openrouter/free
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+2026-11-18 23:25:16,122 | ERROR | support_assistant.api | trace_id=02ea51578a202690da3df3f1e8d0c125 span_id=5c2fc4dd0d76cf44 | query_failed
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\api.py", line 57, in query
+    return workflow.run(request.question, generate_answer=request.generate_answer)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 325, in run
+    state = self.graph.invoke(initial, config=config)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4025, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3084, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+During task with name 'generate' and id '6fc34f42-2014-0f22-198a-648af0174af6'
+2026-11-18 23:25:16,132 | INFO | support_assistant.api | trace_id=02ea51578a202690da3df3f1e8d0c125 span_id=248b882eee13c66b | http_request request_id=a250bbe6-829d-4731-af04-ff86ee5e9e87 method=POST path=/api/v1/query status=500 duration_ms=19725.41
+2026-11-18 23:27:06,865 | INFO | support_assistant.retrieval.reranker | trace_id=5824bb797618ae790ddf4f0d2ece540f span_id=730ac4263e7c881b | #--->>Starting document reranking
+2026-11-18 23:27:12,178 | INFO | httpx2 | trace_id=5824bb797618ae790ddf4f0d2ece540f span_id=942ede062fe5a2ba | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-18 23:27:40,528 | INFO | support_assistant.generation.llm_service | trace_id=5824bb797618ae790ddf4f0d2ece540f span_id=942ede062fe5a2ba | llm_call_completed provider=openrouter model=openrouter/free duration_ms=31640.05
+2026-11-18 23:27:40,583 | INFO | support_assistant.api | trace_id=5824bb797618ae790ddf4f0d2ece540f span_id=c3461765e0345c18 | http_request request_id=f92b7e4c-be08-48b3-8793-5f4c325ea235 method=POST path=/api/v1/query status=200 duration_ms=33768.07
+2026-11-18 23:30:08,323 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-18 23:30:08,655 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-18 23:30:08,690 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-11-18 23:30:09,416 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-18 23:30:09,664 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-18 23:30:09,990 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-11-18 23:30:10,148 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-18 23:30:10,390 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-18 23:30:10,648 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/233902d25c440f23af6f7d6e94d2946bac0bee0a/modules.json "HTTP/1.1 404 Not Found"
+2026-11-18 23:30:10,650 | WARNING | huggingface_hub.utils._http | trace_id=- span_id=- | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-18 23:30:10,653 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-11-18 23:30:11,109 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-18 23:30:11,352 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-18 23:30:25,649 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-18 23:30:25,933 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-18 23:30:25,945 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-11-18 23:30:26,514 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-18 23:30:26,781 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-18 23:30:27,076 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-11-18 23:30:27,077 | WARNING | huggingface_hub.utils._http | trace_id=- span_id=- | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-18 23:30:27,257 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-18 23:30:27,493 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-18 23:30:27,735 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/233902d25c440f23af6f7d6e94d2946bac0bee0a/modules.json "HTTP/1.1 404 Not Found"
+2026-11-18 23:30:27,737 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-11-18 23:30:28,164 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-18 23:30:28,445 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-18 23:30:28,596 | INFO | support_assistant.retrieval.reranker | trace_id=00b65c12dadc85cd4468fe1467af0dd1 span_id=7bf5543054aa5613 | #--->>Starting document reranking
+2026-11-18 23:30:33,674 | INFO | httpx2 | trace_id=00b65c12dadc85cd4468fe1467af0dd1 span_id=d0958273817f7f1a | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-18 23:30:37,236 | INFO | support_assistant.generation.llm_service | trace_id=00b65c12dadc85cd4468fe1467af0dd1 span_id=d0958273817f7f1a | llm_call_completed provider=openrouter model=openrouter/free duration_ms=6727.80
+2026-11-18 23:30:37,253 | INFO | support_assistant.api | trace_id=00b65c12dadc85cd4468fe1467af0dd1 span_id=984c5cfa5e22409d | http_request request_id=fa7376aa-278a-498f-a724-488f06015d90 method=POST path=/api/v1/query status=200 duration_ms=8701.31
+2026-11-18 23:30:52,870 | INFO | support_assistant.retrieval.reranker | trace_id=a2f2eba6806ef6ea9e3454451b50bdf4 span_id=01ab30bb8622be43 | #--->>Starting document reranking
+2026-11-18 23:30:57,978 | INFO | httpx2 | trace_id=a2f2eba6806ef6ea9e3454451b50bdf4 span_id=0f2423a5d0f753d5 | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-18 23:31:05,754 | INFO | support_assistant.generation.llm_service | trace_id=a2f2eba6806ef6ea9e3454451b50bdf4 span_id=0f2423a5d0f753d5 | llm_call_completed provider=openrouter model=openrouter/free duration_ms=10860.55
+2026-11-18 23:31:05,780 | INFO | support_assistant.api | trace_id=a2f2eba6806ef6ea9e3454451b50bdf4 span_id=858b9be45f5b3d97 | http_request request_id=2b21773d-9dd1-4b21-916f-17bf1dd1f118 method=POST path=/api/v1/query status=200 duration_ms=12986.59
+2026-11-18 23:33:01,363 | INFO | support_assistant.retrieval.reranker | trace_id=65d329377c2153e304e1a2f6b325497b span_id=971b4633d50c9cfc | #--->>Starting document reranking
+2026-11-18 23:33:06,537 | INFO | httpx2 | trace_id=65d329377c2153e304e1a2f6b325497b span_id=b23cc330cc625270 | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-18 23:33:10,529 | ERROR | support_assistant.generation.llm_service | trace_id=65d329377c2153e304e1a2f6b325497b span_id=b23cc330cc625270 | llm_call_failed provider=openrouter model=openrouter/free
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+2026-11-18 23:33:10,584 | ERROR | support_assistant.api | trace_id=65d329377c2153e304e1a2f6b325497b span_id=c6d26f8a48f60f09 | query_failed
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\api.py", line 57, in query
+    return workflow.run(request.question, generate_answer=request.generate_answer)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 325, in run
+    state = self.graph.invoke(initial, config=config)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4025, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3084, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+During task with name 'generate' and id '1ce37146-6794-6c2e-e6e4-a485f068ea3e'
+2026-11-18 23:33:10,589 | INFO | support_assistant.api | trace_id=65d329377c2153e304e1a2f6b325497b span_id=1a209e8523a376d9 | http_request request_id=569523de-a602-4592-aa42-11f13e29c40b method=POST path=/api/v1/query status=500 duration_ms=9279.83
+2026-11-18 23:33:16,538 | INFO | support_assistant.retrieval.reranker | trace_id=e52af56d67fa17ca1fc91a65dfbb6baf span_id=294e39606a4944da | #--->>Starting document reranking
+2026-11-18 23:33:21,724 | INFO | httpx2 | trace_id=e52af56d67fa17ca1fc91a65dfbb6baf span_id=69bbbba75ce19aca | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-18 23:33:33,259 | ERROR | support_assistant.generation.llm_service | trace_id=e52af56d67fa17ca1fc91a65dfbb6baf span_id=69bbbba75ce19aca | llm_call_failed provider=openrouter model=openrouter/free
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+2026-11-18 23:33:33,308 | ERROR | support_assistant.api | trace_id=e52af56d67fa17ca1fc91a65dfbb6baf span_id=0a4501faf8fde943 | query_failed
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\api.py", line 57, in query
+    return workflow.run(request.question, generate_answer=request.generate_answer)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 325, in run
+    state = self.graph.invoke(initial, config=config)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4025, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3084, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+During task with name 'generate' and id '2cd3539a-5708-77b5-b7f7-2f12ad5264e7'
+2026-11-18 23:33:33,313 | INFO | support_assistant.api | trace_id=e52af56d67fa17ca1fc91a65dfbb6baf span_id=0613ef19d5949947 | http_request request_id=d646a223-bbab-41e9-8221-00ceb0845dfc method=POST path=/api/v1/query status=500 duration_ms=16824.6
+2026-11-18 23:33:36,174 | INFO | support_assistant.retrieval.reranker | trace_id=0e5c66d7e15ad5b91ef55ad2a8fab688 span_id=ba662e7a1ea3504e | #--->>Starting document reranking
+2026-11-18 23:33:41,395 | INFO | httpx2 | trace_id=0e5c66d7e15ad5b91ef55ad2a8fab688 span_id=9b5bc0d0fb34199c | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-18 23:35:03,937 | ERROR | support_assistant.generation.llm_service | trace_id=0e5c66d7e15ad5b91ef55ad2a8fab688 span_id=9b5bc0d0fb34199c | llm_call_failed provider=openrouter model=openrouter/free
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+2026-11-18 23:35:04,015 | ERROR | support_assistant.api | trace_id=0e5c66d7e15ad5b91ef55ad2a8fab688 span_id=5c92b37dc8b77d77 | query_failed
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\api.py", line 57, in query
+    return workflow.run(request.question, generate_answer=request.generate_answer)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 325, in run
+    state = self.graph.invoke(initial, config=config)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4025, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3084, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+During task with name 'generate' and id '0c01de08-4bb9-d318-39f4-04471b74e1e8'
+2026-11-18 23:35:04,025 | INFO | support_assistant.api | trace_id=0e5c66d7e15ad5b91ef55ad2a8fab688 span_id=206a93d570362335 | http_request request_id=ff23314c-a2b5-4abe-87ca-7dc9f9a1b34a method=POST path=/api/v1/query status=500 duration_ms=87917.23
+2026-11-18 23:35:11,633 | INFO | support_assistant.retrieval.reranker | trace_id=6d865da49352e3a04d51d043ee877293 span_id=ebf1ff7654831e00 | #--->>Starting document reranking
+2026-11-18 23:35:16,814 | INFO | httpx2 | trace_id=6d865da49352e3a04d51d043ee877293 span_id=a769416dbe65850b | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-18 23:35:28,682 | INFO | support_assistant.generation.llm_service | trace_id=6d865da49352e3a04d51d043ee877293 span_id=a769416dbe65850b | llm_call_completed provider=openrouter model=openrouter/free duration_ms=14934.83
+2026-11-18 23:35:28,713 | INFO | support_assistant.api | trace_id=6d865da49352e3a04d51d043ee877293 span_id=ca011c05ac076760 | http_request request_id=2f5831df-e119-4b10-b572-0ac0c2029cfa method=POST path=/api/v1/query status=200 duration_ms=17146.49
+2026-11-18 23:36:47,517 | INFO | support_assistant.retrieval.reranker | trace_id=42c3e362d921038cceea3f36685fe0b0 span_id=f72ddc11b73c3f18 | #--->>Starting document reranking
+2026-11-18 23:36:52,489 | INFO | httpx2 | trace_id=42c3e362d921038cceea3f36685fe0b0 span_id=804ad3def47489a2 | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-18 23:37:22,340 | ERROR | support_assistant.generation.llm_service | trace_id=42c3e362d921038cceea3f36685fe0b0 span_id=804ad3def47489a2 | llm_call_failed provider=openrouter model=openrouter/free
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+2026-11-18 23:37:22,383 | ERROR | support_assistant.api | trace_id=42c3e362d921038cceea3f36685fe0b0 span_id=e6978a9fedf09c27 | query_failed
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\api.py", line 57, in query
+    return workflow.run(request.question, generate_answer=request.generate_answer)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 325, in run
+    state = self.graph.invoke(initial, config=config)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4025, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3084, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+During task with name 'generate' and id 'e3fae504-1276-cd8c-786c-426407bb618d'
+2026-11-18 23:37:22,388 | INFO | support_assistant.api | trace_id=42c3e362d921038cceea3f36685fe0b0 span_id=1631da8d57a6b74e | http_request request_id=2a5ffbc2-f53e-4e34-9a92-83a375125430 method=POST path=/api/v1/query status=500 duration_ms=34922.16
+2026-11-18 23:37:25,838 | INFO | support_assistant.retrieval.reranker | trace_id=69161c5ce94b78a18a1f8aa5eb62d6f6 span_id=b785c9d84f8a407c | #--->>Starting document reranking
+2026-11-18 23:37:30,813 | INFO | httpx2 | trace_id=69161c5ce94b78a18a1f8aa5eb62d6f6 span_id=67d6ec45f116c03e | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-18 23:37:39,622 | ERROR | support_assistant.generation.llm_service | trace_id=69161c5ce94b78a18a1f8aa5eb62d6f6 span_id=67d6ec45f116c03e | llm_call_failed provider=openrouter model=openrouter/free
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+2026-11-18 23:37:39,667 | ERROR | support_assistant.api | trace_id=69161c5ce94b78a18a1f8aa5eb62d6f6 span_id=276dfd695204e8cd | query_failed
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\api.py", line 57, in query
+    return workflow.run(request.question, generate_answer=request.generate_answer)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 325, in run
+    state = self.graph.invoke(initial, config=config)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4025, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3084, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+During task with name 'generate' and id '17e9b97d-f491-e004-a7cb-c50e041c9009'
+2026-11-18 23:37:39,677 | INFO | support_assistant.api | trace_id=69161c5ce94b78a18a1f8aa5eb62d6f6 span_id=fc9895ec1908d52e | http_request request_id=fbecffa1-1bd3-4fef-bcbe-d86d1e80ef10 method=POST path=/api/v1/query status=500 duration_ms=13895.45
+2026-11-18 23:37:54,538 | INFO | support_assistant.retrieval.reranker | trace_id=457c1897bc35d78502d74e99fe534edc span_id=a66c3cf3b581a7fb | #--->>Starting document reranking
+2026-11-18 23:37:59,658 | INFO | httpx2 | trace_id=457c1897bc35d78502d74e99fe534edc span_id=ec9c8b0e40506924 | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-18 23:38:27,248 | ERROR | support_assistant.generation.llm_service | trace_id=457c1897bc35d78502d74e99fe534edc span_id=ec9c8b0e40506924 | llm_call_failed provider=openrouter model=openrouter/free
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+2026-11-18 23:38:27,267 | ERROR | support_assistant.api | trace_id=457c1897bc35d78502d74e99fe534edc span_id=bc24f2d59d296c05 | query_failed
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\api.py", line 57, in query
+    return workflow.run(request.question, generate_answer=request.generate_answer)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 325, in run
+    state = self.graph.invoke(initial, config=config)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4025, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3084, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+During task with name 'generate' and id '173445d8-ffa6-5609-e8bb-859ce39ebdff'
+2026-11-18 23:38:27,278 | INFO | support_assistant.api | trace_id=457c1897bc35d78502d74e99fe534edc span_id=518c593aa0c008fa | http_request request_id=5f9ca9d6-bb37-4118-a5a7-08d2dc1d35b6 method=POST path=/api/v1/query status=500 duration_ms=32805.47
+2026-11-18 23:38:45,697 | INFO | support_assistant.retrieval.reranker | trace_id=a3eae09393b481b599b03707e221ddd6 span_id=bbcae8785be97602 | #--->>Starting document reranking
+2026-11-18 23:38:50,847 | INFO | httpx2 | trace_id=a3eae09393b481b599b03707e221ddd6 span_id=0f374b00a7f30719 | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-18 23:39:17,332 | INFO | support_assistant.generation.llm_service | trace_id=a3eae09393b481b599b03707e221ddd6 span_id=0f374b00a7f30719 | llm_call_completed provider=openrouter model=openrouter/free duration_ms=29565.50
+2026-11-18 23:39:19,492 | INFO | support_assistant.api | trace_id=a3eae09393b481b599b03707e221ddd6 span_id=554428d6aabd5073 | http_request request_id=6a56e6fb-e50b-4357-9116-a95defeba089 method=POST path=/api/v1/query status=200 duration_ms=33852.36
+2026-11-18 23:40:24,675 | INFO | support_assistant.retrieval.reranker | trace_id=a9b99422c080275a5de392b2b5852eef span_id=3e3a129090a5cff4 | #--->>Starting document reranking
+2026-11-18 23:40:29,523 | INFO | httpx2 | trace_id=a9b99422c080275a5de392b2b5852eef span_id=54ad92130e864e59 | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-18 23:40:44,815 | ERROR | support_assistant.generation.llm_service | trace_id=a9b99422c080275a5de392b2b5852eef span_id=54ad92130e864e59 | llm_call_failed provider=openrouter model=openrouter/free
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+2026-11-18 23:40:44,878 | ERROR | support_assistant.api | trace_id=a9b99422c080275a5de392b2b5852eef span_id=190ecac27e788580 | query_failed
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\api.py", line 57, in query
+    return workflow.run(request.question, generate_answer=request.generate_answer)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 325, in run
+    state = self.graph.invoke(initial, config=config)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4025, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3084, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+During task with name 'generate' and id 'fc37a7fa-0244-69bf-c34c-c28e8eb1612a'
+2026-11-18 23:40:44,883 | INFO | support_assistant.api | trace_id=a9b99422c080275a5de392b2b5852eef span_id=6a5527b2f86846f9 | http_request request_id=d44310e4-50c0-4772-bf33-08f2ca6b6169 method=POST path=/api/v1/query status=500 duration_ms=20281.12
+2026-11-18 23:40:48,337 | INFO | support_assistant.retrieval.reranker | trace_id=4e3b0c027b220181a68eadec45e7952c span_id=8ddcacb81b3b8a40 | #--->>Starting document reranking
+2026-11-18 23:40:53,303 | INFO | httpx2 | trace_id=4e3b0c027b220181a68eadec45e7952c span_id=cbb1f9959cf8e565 | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-18 23:41:14,678 | INFO | support_assistant.generation.llm_service | trace_id=4e3b0c027b220181a68eadec45e7952c span_id=cbb1f9959cf8e565 | llm_call_completed provider=openrouter model=openrouter/free duration_ms=24437.43
+2026-11-18 23:41:14,718 | INFO | support_assistant.api | trace_id=4e3b0c027b220181a68eadec45e7952c span_id=ed7a033afb826477 | http_request request_id=0ad2cb50-6a05-480c-bcdf-f7a1a9002d72 method=POST path=/api/v1/query status=200 duration_ms=26447.78
+2026-11-19 00:01:39,146 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-19 00:01:39,433 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-19 00:01:39,457 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-11-19 00:01:39,999 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-19 00:01:40,262 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-19 00:01:40,557 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-11-19 00:01:40,558 | WARNING | huggingface_hub.utils._http | trace_id=- span_id=- | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-19 00:01:40,692 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-19 00:01:40,944 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-19 00:01:41,192 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/233902d25c440f23af6f7d6e94d2946bac0bee0a/modules.json "HTTP/1.1 404 Not Found"
+2026-11-19 00:01:41,195 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-11-19 00:01:41,593 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-19 00:01:41,837 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-19 00:01:41,932 | INFO | support_assistant.retrieval.reranker | trace_id=291610ef9e86bf7ad32c5c9ebc876a8b span_id=44d5c8c6e19a09cb | #--->>Starting document reranking
+2026-11-19 00:01:46,896 | INFO | httpx2 | trace_id=291610ef9e86bf7ad32c5c9ebc876a8b span_id=7989eacd35e80080 | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-19 00:02:22,900 | INFO | support_assistant.generation.llm_service | trace_id=291610ef9e86bf7ad32c5c9ebc876a8b span_id=7989eacd35e80080 | llm_call_completed provider=openrouter model=openrouter/free duration_ms=39142.33
+2026-11-19 00:03:44,089 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-19 00:03:44,376 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-19 00:03:44,390 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-11-19 00:03:44,929 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-19 00:03:45,169 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-19 00:03:45,451 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-11-19 00:03:45,452 | WARNING | huggingface_hub.utils._http | trace_id=- span_id=- | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-19 00:03:45,569 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-19 00:03:45,817 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-19 00:03:46,056 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/233902d25c440f23af6f7d6e94d2946bac0bee0a/modules.json "HTTP/1.1 404 Not Found"
+2026-11-19 00:03:46,059 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-11-19 00:03:46,471 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-19 00:03:46,713 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-19 00:04:00,372 | INFO | support_assistant.api | trace_id=48671dba5d9b616917052e84c093b83a span_id=b628dd2037fb54b0 | http_request request_id=33ae3d0f-08c5-4c16-91ac-e0b4d4ac1a9b method=GET path=/docs status=200 duration_ms=0.66
+2026-11-19 00:04:00,488 | INFO | support_assistant.api | trace_id=5ef2f227f3a27974b52a5c78d3ec830f span_id=6edb0dbed94d4e77 | http_request request_id=bdd0b0bb-77a3-4fb6-a3cb-d66c4269a7fb method=GET path=/openapi.json status=200 duration_ms=12.86
+2026-11-19 00:04:37,556 | INFO | support_assistant.retrieval.reranker | trace_id=eee6d6dc295cad1ab2c3e4654d95593b span_id=aa333f333f8a3b06 | #--->>Starting document reranking
+2026-11-19 00:04:42,816 | INFO | httpx2 | trace_id=eee6d6dc295cad1ab2c3e4654d95593b span_id=bad27847710343e7 | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-19 00:05:17,119 | INFO | support_assistant.generation.llm_service | trace_id=eee6d6dc295cad1ab2c3e4654d95593b span_id=bad27847710343e7 | llm_call_completed provider=openrouter model=openrouter/free duration_ms=37520.77
+2026-11-19 00:05:17,133 | INFO | support_assistant.api | trace_id=eee6d6dc295cad1ab2c3e4654d95593b span_id=977afbc527b7a421 | http_request request_id=fb9007a5-d561-499e-a8ce-69e419d7e2fe method=POST path=/api/v1/query status=200 duration_ms=39641.43
+2026-11-19 00:06:04,743 | INFO | support_assistant.retrieval.reranker | trace_id=507d7e5b9d953034348507ccb1a7ea8a span_id=41467a2ba22be879 | #--->>Starting document reranking
+2026-11-19 00:06:09,662 | INFO | httpx2 | trace_id=507d7e5b9d953034348507ccb1a7ea8a span_id=9701ee137f77c32e | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-19 00:06:33,083 | ERROR | support_assistant.generation.llm_service | trace_id=507d7e5b9d953034348507ccb1a7ea8a span_id=9701ee137f77c32e | llm_call_failed provider=openrouter model=openrouter/free
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+2026-11-19 00:06:33,164 | ERROR | support_assistant.api | trace_id=507d7e5b9d953034348507ccb1a7ea8a span_id=252fe3fc37380904 | query_failed
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\api.py", line 57, in query
+    return workflow.run(request.question, generate_answer=request.generate_answer)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 325, in run
+    state = self.graph.invoke(initial, config=config)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4025, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3084, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+During task with name 'generate' and id '1c08012b-630a-f065-fbde-97ebb1775f04'
+2026-11-19 00:06:33,173 | INFO | support_assistant.api | trace_id=507d7e5b9d953034348507ccb1a7ea8a span_id=2694df9ddf803890 | http_request request_id=f2cf4e24-fe5b-484c-a04f-f875ee8d0e8e method=POST path=/api/v1/query status=500 duration_ms=28497.89
+2026-11-19 00:07:46,723 | INFO | support_assistant.retrieval.reranker | trace_id=ed8f5b4717befc65c560c74376aa3015 span_id=ba3b5454b4ad5bf7 | #--->>Starting document reranking
+2026-11-19 00:07:51,820 | INFO | httpx2 | trace_id=ed8f5b4717befc65c560c74376aa3015 span_id=8ac69613cb2853cb | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-19 00:08:28,165 | INFO | support_assistant.generation.llm_service | trace_id=ed8f5b4717befc65c560c74376aa3015 span_id=8ac69613cb2853cb | llm_call_completed provider=openrouter model=openrouter/free duration_ms=39420.06
+2026-11-19 00:08:28,192 | INFO | support_assistant.api | trace_id=ed8f5b4717befc65c560c74376aa3015 span_id=8e7454aa9014701e | http_request request_id=c54bf8b3-67c4-4daa-9b85-0dce2a6297a7 method=POST path=/api/v1/query status=200 duration_ms=41538.46
+2026-11-19 00:09:27,410 | INFO | support_assistant.retrieval.reranker | trace_id=e1cd501b113ccf526226ae4145f88fa3 span_id=63e4241c8de4af56 | #--->>Starting document reranking
+2026-11-19 00:09:32,662 | INFO | httpx2 | trace_id=e1cd501b113ccf526226ae4145f88fa3 span_id=60d2a8dabcd17d5d | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-19 00:09:45,440 | INFO | support_assistant.generation.llm_service | trace_id=e1cd501b113ccf526226ae4145f88fa3 span_id=60d2a8dabcd17d5d | llm_call_completed provider=openrouter model=openrouter/free duration_ms=15845.12
+2026-11-19 00:09:45,478 | INFO | support_assistant.api | trace_id=e1cd501b113ccf526226ae4145f88fa3 span_id=946dcbdc06773436 | http_request request_id=61b09f25-0e82-413c-82a0-29a5040050bf method=POST path=/api/v1/query status=200 duration_ms=18131.62
+2026-11-19 00:10:20,200 | INFO | support_assistant.retrieval.reranker | trace_id=9dfe7155008d844c16f648beaf1f9ae3 span_id=616bb02c14236d40 | #--->>Starting document reranking
+2026-11-19 00:10:25,182 | INFO | httpx2 | trace_id=9dfe7155008d844c16f648beaf1f9ae3 span_id=931e64fcdaac6e70 | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-19 00:10:35,464 | INFO | support_assistant.generation.llm_service | trace_id=9dfe7155008d844c16f648beaf1f9ae3 span_id=931e64fcdaac6e70 | llm_call_completed provider=openrouter model=openrouter/free duration_ms=13407.71
+2026-11-19 00:10:35,475 | INFO | support_assistant.api | trace_id=9dfe7155008d844c16f648beaf1f9ae3 span_id=640e4d870261cefb | http_request request_id=6f4c872d-66ea-4ada-923d-e7e70cdce3e6 method=POST path=/api/v1/query status=200 duration_ms=15327.45
+2026-11-19 00:16:07,346 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-19 00:16:07,641 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-19 00:16:07,662 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-11-19 00:16:08,196 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-19 00:16:08,432 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-19 00:16:08,732 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-11-19 00:16:08,887 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-19 00:16:09,210 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-19 00:16:09,450 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/233902d25c440f23af6f7d6e94d2946bac0bee0a/modules.json "HTTP/1.1 404 Not Found"
+2026-11-19 00:16:09,452 | WARNING | huggingface_hub.utils._http | trace_id=- span_id=- | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-19 00:16:09,455 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-11-19 00:16:09,850 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-19 00:16:10,093 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-19 00:16:47,533 | INFO | support_assistant.api | trace_id=27770c85b5e6cc928f4f0dfd2a4c7bd3 span_id=b39b89bd7d068f8b | http_request request_id=a276d97a-82ca-4364-b390-320c3f80a93f method=GET path=/docs status=200 duration_ms=1.36
+2026-11-19 00:16:47,696 | INFO | support_assistant.api | trace_id=9e4ce019d778c708031c2d8ba2117738 span_id=69f6c617d0869b37 | http_request request_id=e09c0b9e-d7b7-4bac-9126-5305b7fe632f method=GET path=/openapi.json status=200 duration_ms=12.35
+2026-11-19 00:17:14,434 | INFO | support_assistant.retrieval.reranker | trace_id=dad77163bda9b297059fb430b1367eee span_id=c24e60a2c3719a6e | #--->>Starting document reranking
+2026-11-19 00:17:19,617 | INFO | httpx2 | trace_id=dad77163bda9b297059fb430b1367eee span_id=b64139502e3ef347 | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-19 00:17:31,590 | INFO | support_assistant.generation.llm_service | trace_id=dad77163bda9b297059fb430b1367eee span_id=b64139502e3ef347 | llm_call_completed provider=openrouter model=openrouter/free duration_ms=15175.21
+2026-11-19 00:17:31,602 | INFO | support_assistant.api | trace_id=dad77163bda9b297059fb430b1367eee span_id=8dae2d84e9e32ca1 | http_request request_id=2c634e8e-784c-44ef-97e7-75ad512ae60c method=POST path=/api/v1/query status=200 duration_ms=17247.91
+2026-11-19 00:19:42,722 | INFO | support_assistant.retrieval.reranker | trace_id=525b1d2d2bfec7f7e3182909da11e851 span_id=bb8548b820674bdb | #--->>Starting document reranking
+2026-11-19 00:19:47,964 | INFO | httpx2 | trace_id=525b1d2d2bfec7f7e3182909da11e851 span_id=d0992ddbe440f73a | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-19 00:19:56,366 | INFO | support_assistant.generation.llm_service | trace_id=525b1d2d2bfec7f7e3182909da11e851 span_id=d0992ddbe440f73a | llm_call_completed provider=openrouter model=openrouter/free duration_ms=11478.01
+2026-11-19 00:19:56,374 | INFO | support_assistant.api | trace_id=525b1d2d2bfec7f7e3182909da11e851 span_id=beb16a8b6774b4f8 | http_request request_id=aee49c0d-5f44-47ca-8d5c-fc2ace0c310e method=POST path=/api/v1/query status=200 duration_ms=13721.97
+2026-11-19 00:20:47,178 | INFO | support_assistant.retrieval.reranker | trace_id=de72c7f36c317d977106a59dc8097197 span_id=c5a3330ea56ae166 | #--->>Starting document reranking
+2026-11-19 00:20:52,260 | INFO | httpx2 | trace_id=de72c7f36c317d977106a59dc8097197 span_id=e00654ed8531e48c | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-19 00:21:02,711 | INFO | support_assistant.generation.llm_service | trace_id=de72c7f36c317d977106a59dc8097197 span_id=e00654ed8531e48c | llm_call_completed provider=openrouter model=openrouter/free duration_ms=13531.21
+2026-11-19 00:21:02,749 | INFO | support_assistant.api | trace_id=de72c7f36c317d977106a59dc8097197 span_id=36bc96b0d9781c2b | http_request request_id=48d3829c-31da-4757-a7a5-20871e41ee48 method=POST path=/api/v1/query status=200 duration_ms=15648.99
+2026-11-19 00:22:21,889 | INFO | support_assistant.retrieval.reranker | trace_id=349d40e5e84b04dc94de398c2ed123ea span_id=04724f0da9b3eb4d | #--->>Starting document reranking
+2026-11-19 00:22:26,781 | INFO | httpx2 | trace_id=349d40e5e84b04dc94de398c2ed123ea span_id=46eed624737fc65e | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-19 00:22:38,746 | INFO | support_assistant.generation.llm_service | trace_id=349d40e5e84b04dc94de398c2ed123ea span_id=46eed624737fc65e | llm_call_completed provider=openrouter model=openrouter/free duration_ms=15117.62
+2026-11-19 00:22:38,756 | INFO | support_assistant.api | trace_id=349d40e5e84b04dc94de398c2ed123ea span_id=366a7b5c8ee9dfae | http_request request_id=d445795d-721f-478e-a79b-2727ad355ded method=POST path=/api/v1/query status=200 duration_ms=16919.96
+2026-11-19 00:37:03,290 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-19 00:40:27,226 | ERROR | opentelemetry.sdk.metrics._internal.export | trace_id=- span_id=- | Exception while exporting metrics
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\metrics\_internal\export\__init__.py", line 583, in _receive_metrics
+    self._exporter.export(metrics_data, timeout_millis=timeout_millis)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\metrics\_internal\export\__init__.py", line 163, in export
+    self.out.write(self.formatter(metrics_data))
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: I/O operation on closed file.
+2026-11-19 00:40:27,280 | ERROR | opentelemetry.sdk._shared_internal | trace_id=- span_id=- | Exception while exporting Span.
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\_shared_internal\__init__.py", line 187, in _export
+    self._exporter.export(batch)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\trace\export\__init__.py", line 311, in export
+    self.out.write(self.formatter(span))
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: I/O operation on closed file.
+2026-11-19 00:41:05,280 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-19 00:41:08,197 | ERROR | opentelemetry.sdk.metrics._internal.export | trace_id=- span_id=- | Exception while exporting metrics
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\metrics\_internal\export\__init__.py", line 583, in _receive_metrics
+    self._exporter.export(metrics_data, timeout_millis=timeout_millis)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\metrics\_internal\export\__init__.py", line 163, in export
+    self.out.write(self.formatter(metrics_data))
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: I/O operation on closed file.
+2026-11-19 00:41:08,205 | ERROR | opentelemetry.sdk._shared_internal | trace_id=- span_id=- | Exception while exporting Span.
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\_shared_internal\__init__.py", line 187, in _export
+    self._exporter.export(batch)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\trace\export\__init__.py", line 311, in export
+    self.out.write(self.formatter(span))
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: I/O operation on closed file.
+2026-11-19 00:42:50,271 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-19 00:42:51,063 | ERROR | opentelemetry.sdk.metrics._internal.export | trace_id=- span_id=- | Exception while exporting metrics
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\metrics\_internal\export\__init__.py", line 583, in _receive_metrics
+    self._exporter.export(metrics_data, timeout_millis=timeout_millis)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\metrics\_internal\export\__init__.py", line 163, in export
+    self.out.write(self.formatter(metrics_data))
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: I/O operation on closed file.
+2026-11-19 00:42:51,071 | ERROR | opentelemetry.sdk._shared_internal | trace_id=- span_id=- | Exception while exporting Span.
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\_shared_internal\__init__.py", line 187, in _export
+    self._exporter.export(batch)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\trace\export\__init__.py", line 311, in export
+    self.out.write(self.formatter(span))
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: I/O operation on closed file.
+2026-11-19 00:44:38,963 | ERROR | opentelemetry.sdk.metrics._internal.export | trace_id=- span_id=- | Exception while exporting metrics
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\metrics\_internal\export\__init__.py", line 583, in _receive_metrics
+    self._exporter.export(metrics_data, timeout_millis=timeout_millis)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\metrics\_internal\export\__init__.py", line 163, in export
+    self.out.write(self.formatter(metrics_data))
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: I/O operation on closed file.
+2026-11-19 00:44:38,972 | ERROR | opentelemetry.sdk._shared_internal | trace_id=- span_id=- | Exception while exporting Span.
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\_shared_internal\__init__.py", line 187, in _export
+    self._exporter.export(batch)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\trace\export\__init__.py", line 311, in export
+    self.out.write(self.formatter(span))
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: I/O operation on closed file.
+2026-11-19 00:44:51,120 | ERROR | opentelemetry.sdk.metrics._internal.export | trace_id=- span_id=- | Exception while exporting metrics
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\metrics\_internal\export\__init__.py", line 583, in _receive_metrics
+    self._exporter.export(metrics_data, timeout_millis=timeout_millis)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\metrics\_internal\export\__init__.py", line 163, in export
+    self.out.write(self.formatter(metrics_data))
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: I/O operation on closed file.
+2026-11-19 00:44:51,127 | ERROR | opentelemetry.sdk._shared_internal | trace_id=- span_id=- | Exception while exporting Span.
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\_shared_internal\__init__.py", line 187, in _export
+    self._exporter.export(batch)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\trace\export\__init__.py", line 311, in export
+    self.out.write(self.formatter(span))
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: I/O operation on closed file.
+2026-11-19 00:58:00,133 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-19 00:58:00,449 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-19 00:58:00,497 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-11-19 00:58:01,123 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-19 00:58:01,364 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-19 00:58:01,737 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-11-19 00:58:01,739 | WARNING | huggingface_hub.utils._http | trace_id=- span_id=- | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-19 00:58:01,960 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-19 00:58:02,194 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-19 00:58:02,442 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/233902d25c440f23af6f7d6e94d2946bac0bee0a/modules.json "HTTP/1.1 404 Not Found"
+2026-11-19 00:58:02,445 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-11-19 00:58:02,943 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-19 00:58:03,188 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-19 00:58:03,349 | INFO | support_assistant.retrieval.reranker | trace_id=64d58a3feb277a02aa3024ba92f57fa9 span_id=d4511b380694115b | #--->>Starting document reranking
+2026-11-19 01:02:22,035 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-19 01:02:22,325 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-19 01:02:22,341 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-11-19 01:02:22,931 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-19 01:02:23,185 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-19 01:02:23,475 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/2_Normalize/config.json "HTTP/1.1 404 Not Found"
+2026-11-19 01:02:23,477 | WARNING | huggingface_hub.utils._http | trace_id=- span_id=- | Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-11-19 01:02:23,621 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No device provided, using cpu
+2026-11-19 01:02:23,871 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-11-19 01:02:24,104 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: HEAD https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2/resolve/233902d25c440f23af6f7d6e94d2946bac0bee0a/modules.json "HTTP/1.1 404 Not Found"
+2026-11-19 01:02:24,106 | INFO | sentence_transformers.base.model | trace_id=- span_id=- | No modules.json found for cross-encoder/ms-marco-MiniLM-L6-v2, initializing a new CrossEncoder model.
+2026-11-19 01:02:24,565 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-11-19 01:02:24,803 | INFO | httpx2 | trace_id=- span_id=- | HTTP Request: GET https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-11-19 01:02:28,214 | INFO | support_assistant.api | trace_id=c3c3d3b78c75bd800ddb8e9c255d8ca4 span_id=6cd9d1eca72bbc98 | http_request request_id=e4c32226-59a0-4f14-b379-8d497fef9cc4 method=GET path=/docs status=200 duration_ms=0.86
+2026-11-19 01:02:28,341 | INFO | support_assistant.api | trace_id=da7f177f427817ee15e6827cf27fd802 span_id=b79333cd7f4c5368 | http_request request_id=58662d19-f78c-47fb-9fc8-12a1f39d8f0b method=GET path=/openapi.json status=200 duration_ms=10.91
+2026-11-19 01:02:55,471 | INFO | support_assistant.retrieval.reranker | trace_id=6d7e3ba71595afee57ae2b747b571f63 span_id=0447c35904d3a78c | #--->>Starting document reranking
+2026-11-19 01:02:57,569 | INFO | support_assistant.api | trace_id=6d7e3ba71595afee57ae2b747b571f63 span_id=dceff8a2aa373348 | http_request request_id=febde5cd-bc64-413d-a7eb-3bf06836c46b method=POST path=/api/v1/query status=200 duration_ms=2162.2

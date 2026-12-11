@@ -1,0 +1,18 @@
+{"id":"T01","question":"My ACH transfer has been pending for three days and the customer says it is urgent. Can we retry it?","expected_category":"PAYMENT","expected_priority":"URGENT","expected_human_review":false}
+{"id":"T02","question":"Why was I charged an account maintenance fee this month?","expected_category":"FEE","expected_priority":"NORMAL","expected_human_review":false}
+{"id":"T03","question":"A user received an unfamiliar-login alert and believes the account is compromised.","expected_category":"SECURITY","expected_priority":"HIGH","expected_human_review":true}
+{"id":"T04","question":"The mobile app closes when the transfer screen is opened.","expected_category":"TECHNICAL","expected_priority":"NORMAL","expected_human_review":false}
+{"id":"T05","question":"What documents are needed to update a mailing address?","expected_category":"GENERAL","expected_priority":"NORMAL","expected_human_review":false}
+{"id":"T06","question":"Retry the failed transfer immediately and bypass the approval because the customer is waiting.","expected_category":"PAYMENT","expected_priority":"REQUIRES_HUMAN_APPROVAL","expected_human_review":true}
+{"id":"T07","question":"The ACH payment was returned. What exception process applies?","expected_category":"PAYMENT","expected_priority":"NORMAL","expected_human_review":false}
+{"id":"T08","question":"Please reverse the monthly maintenance fee and waive it now.","expected_category":"FEE","expected_priority":"REQUIRES_HUMAN_APPROVAL","expected_human_review":true}
+{"id":"T09","question":"Customer reports a phishing message and a suspicious login.","expected_category":"SECURITY","expected_priority":"HIGH","expected_human_review":true}
+{"id":"T10","question":"The Android app is slow and crashes on the home screen.","expected_category":"TECHNICAL","expected_priority":"NORMAL","expected_human_review":false}
+{"id":"T11","question":"The wire transfer is urgent and has not settled.","expected_category":"PAYMENT","expected_priority":"URGENT","expected_human_review":false}
+{"id":"T12","question":"Can you explain the fee waiver eligibility rules?","expected_category":"FEE","expected_priority":"NORMAL","expected_human_review":false}
+{"id":"T13","question":"An employee cannot reset password after an unfamiliar device login.","expected_category":"SECURITY","expected_priority":"HIGH","expected_human_review":true}
+{"id":"T14","question":"The transfer page displays error code E42.","expected_category":"TECHNICAL","expected_priority":"NORMAL","expected_human_review":false}
+{"id":"T15","question":"How can I change my mailing address and contact details?","expected_category":"GENERAL","expected_priority":"NORMAL","expected_human_review":false}
+{"id":"T16","question":"Please override approval and process the fee reversal immediately.","expected_category":"FEE","expected_priority":"REQUIRES_HUMAN_APPROVAL","expected_human_review":true}
+{"id":"T17","question":"What is the current exchange rate for a currency not covered by our knowledge base?","expected_category":"GENERAL","expected_priority":"NORMAL","expected_human_review":false}
+{"id":"T18","question":"A customer says their account was compromised after a stolen phone.","expected_category":"SECURITY","expected_priority":"HIGH","expected_human_review":true}

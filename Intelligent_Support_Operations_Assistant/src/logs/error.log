@@ -1,0 +1,1488 @@
+2026-11-18 19:42:27,652 | ERROR | support_assistant.generation.llm_service | trace_id=e91154fa030a3b1b23e93dc650476d01 span_id=5c180d89deec6efb | llm_call_failed provider=openrouter model=openrouter/free
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 79, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+2026-11-18 19:42:27,700 | ERROR | support_assistant.workflow | trace_id=e91154fa030a3b1b23e93dc650476d01 span_id=987661b28ce6b7ee | workflow_node_failed node=workflow.generate
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 117, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 79, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+2026-11-18 19:42:27,710 | ERROR | support_assistant.workflow | trace_id=e91154fa030a3b1b23e93dc650476d01 span_id=2d3f90ca05315130 | support_request_failed request_id=d1287978-02df-44d4-8cfe-ad2826e9c8a8
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 183, in run
+    state = self.graph.invoke(initial, config=config)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4025, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3084, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 117, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 79, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+During task with name 'generate' and id '41cc58cd-eb0d-de65-d66f-6bf2156e71e8'
+2026-11-18 19:42:27,719 | ERROR | support_assistant.api | trace_id=e91154fa030a3b1b23e93dc650476d01 span_id=369dc3c59895a888 | query_failed
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\api.py", line 57, in query
+    return workflow.run(request.question, generate_answer=request.generate_answer)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 183, in run
+    state = self.graph.invoke(initial, config=config)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4025, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3084, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 117, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 79, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+During task with name 'generate' and id '41cc58cd-eb0d-de65-d66f-6bf2156e71e8'
+2026-11-18 22:13:07,325 | ERROR | support_assistant.generation.llm_service | trace_id=d5a42aecca602d75e77b41b65c7e9c1e span_id=70bb8b93b0e355ec | llm_call_failed provider=openrouter model=openrouter/free
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+2026-11-18 22:13:07,364 | ERROR | support_assistant.workflow | trace_id=d5a42aecca602d75e77b41b65c7e9c1e span_id=8ab9d09e862b2fe2 | workflow_node_failed node=workflow.generate
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 117, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+2026-11-18 22:13:07,428 | ERROR | support_assistant.workflow | trace_id=d5a42aecca602d75e77b41b65c7e9c1e span_id=d3e5f43ed70bf7b2 | support_request_failed request_id=211eeff8-522f-4369-b809-f8f484843d93
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 183, in run
+    state = self.graph.invoke(initial, config=config)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4025, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3084, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 117, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+During task with name 'generate' and id '56c87010-78b8-0a97-a0f1-7398503c8e45'
+2026-11-18 23:21:33,887 | ERROR | support_assistant.generation.llm_service | trace_id=69d75fefbc9d1888bef2fb7d0a2d1511 span_id=dad2e36795fc3328 | llm_call_failed provider=openrouter model=openrouter/free
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+2026-11-18 23:21:33,897 | ERROR | support_assistant.workflow | trace_id=69d75fefbc9d1888bef2fb7d0a2d1511 span_id=13a79ec4740cd232 | workflow_node_failed node=workflow.generate
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+2026-11-18 23:21:33,909 | ERROR | support_assistant.workflow | trace_id=69d75fefbc9d1888bef2fb7d0a2d1511 span_id=e1b09d00c3296867 | support_request_failed request_id=a18c2139-effd-4725-b0a8-0aed7e2efe1e
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 325, in run
+    state = self.graph.invoke(initial, config=config)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4025, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3084, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+During task with name 'generate' and id '6e93096b-f9b1-ffab-d962-0d3555f19f51'
+2026-11-18 23:21:33,917 | ERROR | support_assistant.api | trace_id=69d75fefbc9d1888bef2fb7d0a2d1511 span_id=998675d8d0ba56c5 | query_failed
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\api.py", line 57, in query
+    return workflow.run(request.question, generate_answer=request.generate_answer)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 325, in run
+    state = self.graph.invoke(initial, config=config)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4025, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3084, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+During task with name 'generate' and id '6e93096b-f9b1-ffab-d962-0d3555f19f51'
+2026-11-18 23:25:16,087 | ERROR | support_assistant.generation.llm_service | trace_id=02ea51578a202690da3df3f1e8d0c125 span_id=3dc4b350c38b7bf2 | llm_call_failed provider=openrouter model=openrouter/free
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+2026-11-18 23:25:16,099 | ERROR | support_assistant.workflow | trace_id=02ea51578a202690da3df3f1e8d0c125 span_id=94e0f1c5ee69ec42 | workflow_node_failed node=workflow.generate
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+2026-11-18 23:25:16,114 | ERROR | support_assistant.workflow | trace_id=02ea51578a202690da3df3f1e8d0c125 span_id=b13fb5ada68c6cf9 | support_request_failed request_id=dcf3042c-8083-4ef8-9baf-291683e0d43e
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 325, in run
+    state = self.graph.invoke(initial, config=config)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4025, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3084, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+During task with name 'generate' and id '6fc34f42-2014-0f22-198a-648af0174af6'
+2026-11-18 23:25:16,122 | ERROR | support_assistant.api | trace_id=02ea51578a202690da3df3f1e8d0c125 span_id=5c2fc4dd0d76cf44 | query_failed
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\api.py", line 57, in query
+    return workflow.run(request.question, generate_answer=request.generate_answer)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 325, in run
+    state = self.graph.invoke(initial, config=config)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4025, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3084, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+During task with name 'generate' and id '6fc34f42-2014-0f22-198a-648af0174af6'
+2026-11-18 23:33:10,529 | ERROR | support_assistant.generation.llm_service | trace_id=65d329377c2153e304e1a2f6b325497b span_id=b23cc330cc625270 | llm_call_failed provider=openrouter model=openrouter/free
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+2026-11-18 23:33:10,546 | ERROR | support_assistant.workflow | trace_id=65d329377c2153e304e1a2f6b325497b span_id=0cb5c22a3762f07c | workflow_node_failed node=workflow.generate
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+2026-11-18 23:33:10,572 | ERROR | support_assistant.workflow | trace_id=65d329377c2153e304e1a2f6b325497b span_id=8262bcd6d4ae8717 | support_request_failed request_id=4b9a8b7a-e97e-4bac-ba55-849149f4d333
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 325, in run
+    state = self.graph.invoke(initial, config=config)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4025, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3084, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+During task with name 'generate' and id '1ce37146-6794-6c2e-e6e4-a485f068ea3e'
+2026-11-18 23:33:10,584 | ERROR | support_assistant.api | trace_id=65d329377c2153e304e1a2f6b325497b span_id=c6d26f8a48f60f09 | query_failed
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\api.py", line 57, in query
+    return workflow.run(request.question, generate_answer=request.generate_answer)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 325, in run
+    state = self.graph.invoke(initial, config=config)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4025, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3084, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+During task with name 'generate' and id '1ce37146-6794-6c2e-e6e4-a485f068ea3e'
+2026-11-18 23:33:33,259 | ERROR | support_assistant.generation.llm_service | trace_id=e52af56d67fa17ca1fc91a65dfbb6baf span_id=69bbbba75ce19aca | llm_call_failed provider=openrouter model=openrouter/free
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+2026-11-18 23:33:33,270 | ERROR | support_assistant.workflow | trace_id=e52af56d67fa17ca1fc91a65dfbb6baf span_id=05b6a18146754bc1 | workflow_node_failed node=workflow.generate
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+2026-11-18 23:33:33,295 | ERROR | support_assistant.workflow | trace_id=e52af56d67fa17ca1fc91a65dfbb6baf span_id=9eecbd178a5c9f34 | support_request_failed request_id=d1a298fd-91e4-4d1c-93ec-7e17a530bc6d
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 325, in run
+    state = self.graph.invoke(initial, config=config)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4025, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3084, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+During task with name 'generate' and id '2cd3539a-5708-77b5-b7f7-2f12ad5264e7'
+2026-11-18 23:33:33,308 | ERROR | support_assistant.api | trace_id=e52af56d67fa17ca1fc91a65dfbb6baf span_id=0a4501faf8fde943 | query_failed
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\api.py", line 57, in query
+    return workflow.run(request.question, generate_answer=request.generate_answer)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 325, in run
+    state = self.graph.invoke(initial, config=config)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4025, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3084, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+During task with name 'generate' and id '2cd3539a-5708-77b5-b7f7-2f12ad5264e7'
+2026-11-18 23:35:03,937 | ERROR | support_assistant.generation.llm_service | trace_id=0e5c66d7e15ad5b91ef55ad2a8fab688 span_id=9b5bc0d0fb34199c | llm_call_failed provider=openrouter model=openrouter/free
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+2026-11-18 23:35:03,960 | ERROR | support_assistant.workflow | trace_id=0e5c66d7e15ad5b91ef55ad2a8fab688 span_id=a390204fa6039036 | workflow_node_failed node=workflow.generate
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+2026-11-18 23:35:03,998 | ERROR | support_assistant.workflow | trace_id=0e5c66d7e15ad5b91ef55ad2a8fab688 span_id=3f9a5d91727c9d5a | support_request_failed request_id=b6bcbe84-48f3-4c40-bd33-22b85c62d5fd
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 325, in run
+    state = self.graph.invoke(initial, config=config)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4025, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3084, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+During task with name 'generate' and id '0c01de08-4bb9-d318-39f4-04471b74e1e8'
+2026-11-18 23:35:04,015 | ERROR | support_assistant.api | trace_id=0e5c66d7e15ad5b91ef55ad2a8fab688 span_id=5c92b37dc8b77d77 | query_failed
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\api.py", line 57, in query
+    return workflow.run(request.question, generate_answer=request.generate_answer)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 325, in run
+    state = self.graph.invoke(initial, config=config)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4025, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3084, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+During task with name 'generate' and id '0c01de08-4bb9-d318-39f4-04471b74e1e8'
+2026-11-18 23:37:22,340 | ERROR | support_assistant.generation.llm_service | trace_id=42c3e362d921038cceea3f36685fe0b0 span_id=804ad3def47489a2 | llm_call_failed provider=openrouter model=openrouter/free
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+2026-11-18 23:37:22,354 | ERROR | support_assistant.workflow | trace_id=42c3e362d921038cceea3f36685fe0b0 span_id=f970b643c7dc62f8 | workflow_node_failed node=workflow.generate
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+2026-11-18 23:37:22,371 | ERROR | support_assistant.workflow | trace_id=42c3e362d921038cceea3f36685fe0b0 span_id=6d8d1d9da3f0f110 | support_request_failed request_id=b69fd444-bca7-4172-a01b-b6a6bda5a4c6
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 325, in run
+    state = self.graph.invoke(initial, config=config)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4025, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3084, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+During task with name 'generate' and id 'e3fae504-1276-cd8c-786c-426407bb618d'
+2026-11-18 23:37:22,383 | ERROR | support_assistant.api | trace_id=42c3e362d921038cceea3f36685fe0b0 span_id=e6978a9fedf09c27 | query_failed
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\api.py", line 57, in query
+    return workflow.run(request.question, generate_answer=request.generate_answer)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 325, in run
+    state = self.graph.invoke(initial, config=config)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4025, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3084, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+During task with name 'generate' and id 'e3fae504-1276-cd8c-786c-426407bb618d'
+2026-11-18 23:37:39,622 | ERROR | support_assistant.generation.llm_service | trace_id=69161c5ce94b78a18a1f8aa5eb62d6f6 span_id=67d6ec45f116c03e | llm_call_failed provider=openrouter model=openrouter/free
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+2026-11-18 23:37:39,632 | ERROR | support_assistant.workflow | trace_id=69161c5ce94b78a18a1f8aa5eb62d6f6 span_id=46874ad4ebead78c | workflow_node_failed node=workflow.generate
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+2026-11-18 23:37:39,658 | ERROR | support_assistant.workflow | trace_id=69161c5ce94b78a18a1f8aa5eb62d6f6 span_id=b858d327675c4dfe | support_request_failed request_id=bf9e48c9-d5f5-49af-8916-e42d87d1f54f
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 325, in run
+    state = self.graph.invoke(initial, config=config)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4025, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3084, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+During task with name 'generate' and id '17e9b97d-f491-e004-a7cb-c50e041c9009'
+2026-11-18 23:37:39,667 | ERROR | support_assistant.api | trace_id=69161c5ce94b78a18a1f8aa5eb62d6f6 span_id=276dfd695204e8cd | query_failed
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\api.py", line 57, in query
+    return workflow.run(request.question, generate_answer=request.generate_answer)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 325, in run
+    state = self.graph.invoke(initial, config=config)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4025, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3084, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+During task with name 'generate' and id '17e9b97d-f491-e004-a7cb-c50e041c9009'
+2026-11-18 23:38:27,248 | ERROR | support_assistant.generation.llm_service | trace_id=457c1897bc35d78502d74e99fe534edc span_id=ec9c8b0e40506924 | llm_call_failed provider=openrouter model=openrouter/free
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+2026-11-18 23:38:27,250 | ERROR | support_assistant.workflow | trace_id=457c1897bc35d78502d74e99fe534edc span_id=64c0cf9c30ecbeed | workflow_node_failed node=workflow.generate
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+2026-11-18 23:38:27,260 | ERROR | support_assistant.workflow | trace_id=457c1897bc35d78502d74e99fe534edc span_id=567d18299969420e | support_request_failed request_id=9b8732f8-2a65-486f-83d2-9bcef06f03a5
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 325, in run
+    state = self.graph.invoke(initial, config=config)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4025, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3084, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+During task with name 'generate' and id '173445d8-ffa6-5609-e8bb-859ce39ebdff'
+2026-11-18 23:38:27,267 | ERROR | support_assistant.api | trace_id=457c1897bc35d78502d74e99fe534edc span_id=bc24f2d59d296c05 | query_failed
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\api.py", line 57, in query
+    return workflow.run(request.question, generate_answer=request.generate_answer)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 325, in run
+    state = self.graph.invoke(initial, config=config)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4025, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3084, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+During task with name 'generate' and id '173445d8-ffa6-5609-e8bb-859ce39ebdff'
+2026-11-18 23:40:44,815 | ERROR | support_assistant.generation.llm_service | trace_id=a9b99422c080275a5de392b2b5852eef span_id=54ad92130e864e59 | llm_call_failed provider=openrouter model=openrouter/free
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+2026-11-18 23:40:44,830 | ERROR | support_assistant.workflow | trace_id=a9b99422c080275a5de392b2b5852eef span_id=1b611152fba4671f | workflow_node_failed node=workflow.generate
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+2026-11-18 23:40:44,863 | ERROR | support_assistant.workflow | trace_id=a9b99422c080275a5de392b2b5852eef span_id=18482a747c587ae3 | support_request_failed request_id=0b004759-a886-4347-990d-d2d83e12c461
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 325, in run
+    state = self.graph.invoke(initial, config=config)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4025, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3084, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+During task with name 'generate' and id 'fc37a7fa-0244-69bf-c34c-c28e8eb1612a'
+2026-11-18 23:40:44,878 | ERROR | support_assistant.api | trace_id=a9b99422c080275a5de392b2b5852eef span_id=190ecac27e788580 | query_failed
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\api.py", line 57, in query
+    return workflow.run(request.question, generate_answer=request.generate_answer)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 325, in run
+    state = self.graph.invoke(initial, config=config)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4025, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3084, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+During task with name 'generate' and id 'fc37a7fa-0244-69bf-c34c-c28e8eb1612a'
+2026-11-19 00:06:33,083 | ERROR | support_assistant.generation.llm_service | trace_id=507d7e5b9d953034348507ccb1a7ea8a span_id=9701ee137f77c32e | llm_call_failed provider=openrouter model=openrouter/free
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+2026-11-19 00:06:33,109 | ERROR | support_assistant.workflow | trace_id=507d7e5b9d953034348507ccb1a7ea8a span_id=3b594b453b74dee1 | workflow_node_failed node=workflow.generate
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+2026-11-19 00:06:33,143 | ERROR | support_assistant.workflow | trace_id=507d7e5b9d953034348507ccb1a7ea8a span_id=5b8ac7124c321253 | support_request_failed request_id=82b74e19-5792-4fc8-969f-28b65dad17a6
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 325, in run
+    state = self.graph.invoke(initial, config=config)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4025, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3084, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+During task with name 'generate' and id '1c08012b-630a-f065-fbde-97ebb1775f04'
+2026-11-19 00:06:33,164 | ERROR | support_assistant.api | trace_id=507d7e5b9d953034348507ccb1a7ea8a span_id=252fe3fc37380904 | query_failed
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\api.py", line 57, in query
+    return workflow.run(request.question, generate_answer=request.generate_answer)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 325, in run
+    state = self.graph.invoke(initial, config=config)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 4025, in invoke
+    for chunk in self.stream(
+                 ~~~~~~~~~~~^
+        input,
+        ^^^^^^
+    ...<11 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\main.py", line 3084, in stream
+    for _ in runner.tick(
+             ~~~~~~~~~~~^
+        [t for t in loop.tasks.values() if not t.writes],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        schedule_task=loop.accept_push,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ):
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_runner.py", line 210, in tick
+    run_with_retry(
+    ~~~~~~~~~~~~~~^
+        t,
+        ^^
+    ...<10 lines>...
+        },
+        ^^
+    )
+    ^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\pregel\_retry.py", line 637, in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 794, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\langgraph\_internal\_runnable.py", line 479, in invoke
+    ret = self.func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\observability\telemetry.py", line 177, in wrapped
+    result = func(*args, **kwargs)
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\workflow\graph.py", line 201, in generate
+    generated = generator.answer(state["question"], state.get("retrieval", {}))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\answer_generator.py", line 10, in answer
+    answer = self.llm.chat(build_messages(question, retrieval_result["context"]))
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\src\support_assistant\generation\llm_service.py", line 84, in chat
+    raise RuntimeError("OpenRouter returned an empty response")
+RuntimeError: OpenRouter returned an empty response
+During task with name 'generate' and id '1c08012b-630a-f065-fbde-97ebb1775f04'
+2026-11-19 00:40:27,226 | ERROR | opentelemetry.sdk.metrics._internal.export | trace_id=- span_id=- | Exception while exporting metrics
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\metrics\_internal\export\__init__.py", line 583, in _receive_metrics
+    self._exporter.export(metrics_data, timeout_millis=timeout_millis)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\metrics\_internal\export\__init__.py", line 163, in export
+    self.out.write(self.formatter(metrics_data))
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: I/O operation on closed file.
+2026-11-19 00:40:27,280 | ERROR | opentelemetry.sdk._shared_internal | trace_id=- span_id=- | Exception while exporting Span.
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\_shared_internal\__init__.py", line 187, in _export
+    self._exporter.export(batch)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\trace\export\__init__.py", line 311, in export
+    self.out.write(self.formatter(span))
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: I/O operation on closed file.
+2026-11-19 00:41:08,197 | ERROR | opentelemetry.sdk.metrics._internal.export | trace_id=- span_id=- | Exception while exporting metrics
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\metrics\_internal\export\__init__.py", line 583, in _receive_metrics
+    self._exporter.export(metrics_data, timeout_millis=timeout_millis)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\metrics\_internal\export\__init__.py", line 163, in export
+    self.out.write(self.formatter(metrics_data))
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: I/O operation on closed file.
+2026-11-19 00:41:08,205 | ERROR | opentelemetry.sdk._shared_internal | trace_id=- span_id=- | Exception while exporting Span.
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\_shared_internal\__init__.py", line 187, in _export
+    self._exporter.export(batch)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\trace\export\__init__.py", line 311, in export
+    self.out.write(self.formatter(span))
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: I/O operation on closed file.
+2026-11-19 00:42:51,063 | ERROR | opentelemetry.sdk.metrics._internal.export | trace_id=- span_id=- | Exception while exporting metrics
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\metrics\_internal\export\__init__.py", line 583, in _receive_metrics
+    self._exporter.export(metrics_data, timeout_millis=timeout_millis)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\metrics\_internal\export\__init__.py", line 163, in export
+    self.out.write(self.formatter(metrics_data))
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: I/O operation on closed file.
+2026-11-19 00:42:51,071 | ERROR | opentelemetry.sdk._shared_internal | trace_id=- span_id=- | Exception while exporting Span.
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\_shared_internal\__init__.py", line 187, in _export
+    self._exporter.export(batch)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\trace\export\__init__.py", line 311, in export
+    self.out.write(self.formatter(span))
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: I/O operation on closed file.
+2026-11-19 00:44:38,963 | ERROR | opentelemetry.sdk.metrics._internal.export | trace_id=- span_id=- | Exception while exporting metrics
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\metrics\_internal\export\__init__.py", line 583, in _receive_metrics
+    self._exporter.export(metrics_data, timeout_millis=timeout_millis)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\metrics\_internal\export\__init__.py", line 163, in export
+    self.out.write(self.formatter(metrics_data))
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: I/O operation on closed file.
+2026-11-19 00:44:38,972 | ERROR | opentelemetry.sdk._shared_internal | trace_id=- span_id=- | Exception while exporting Span.
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\_shared_internal\__init__.py", line 187, in _export
+    self._exporter.export(batch)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\trace\export\__init__.py", line 311, in export
+    self.out.write(self.formatter(span))
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: I/O operation on closed file.
+2026-11-19 00:44:51,120 | ERROR | opentelemetry.sdk.metrics._internal.export | trace_id=- span_id=- | Exception while exporting metrics
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\metrics\_internal\export\__init__.py", line 583, in _receive_metrics
+    self._exporter.export(metrics_data, timeout_millis=timeout_millis)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\metrics\_internal\export\__init__.py", line 163, in export
+    self.out.write(self.formatter(metrics_data))
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: I/O operation on closed file.
+2026-11-19 00:44:51,127 | ERROR | opentelemetry.sdk._shared_internal | trace_id=- span_id=- | Exception while exporting Span.
+Traceback (most recent call last):
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\_shared_internal\__init__.py", line 187, in _export
+    self._exporter.export(batch)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^
+  File "C:\Users\admin\Desktop\Assignment\V6\banking_rag_ingestion_v2\.venv\Lib\site-packages\opentelemetry\sdk\trace\export\__init__.py", line 311, in export
+    self.out.write(self.formatter(span))
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+ValueError: I/O operation on closed file.
